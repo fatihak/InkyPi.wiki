@@ -8,13 +8,13 @@ If you want to build your own plugin, check out the [InkyPi Plugin Development D
 
 When you're done, just edit this page and add your plugin to the list!
 
-Don't forget to share your module in the [🙌 Show and Tell Discussion Board](https://github.com/fatihak/InkyPi/discussions/categories/show-and-tell).
+Don't forget to share your plugin in the [🙌 Show and Tell Discussion Board](https://github.com/fatihak/InkyPi/discussions/categories/show-and-tell).
 
 ### General Advice
 
 We highly recommend you to include the following information in your README file:
 
-- A high quality screenshot of your working module.
+- A high quality screenshot of your working plugin.
 - A short, one sentence, clear description what it does.
 - What external APIs it depend on, including web links to those, and instructions on how to set up API Keys
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
