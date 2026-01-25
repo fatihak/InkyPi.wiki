@@ -1,0 +1,33 @@
+## Module Developers
+
+There is always a need for more plugins. Check out the [💡 Ideas Discussion Board](https://github.com/fatihak/InkyPi/discussions/categories/ideas) to see what people are requesting.
+
+### Create your own plugin
+
+If you want to build your own plugin, check out the [InkyPi Plugin Development Documentation](https://github.com/fatihak/InkyPi/blob/main/docs/building_plugins.md).
+
+When you're done, just edit this page and add your plugin to the list!
+
+Don't forget to share your module in the [🙌 Show and Tell Discussion Board](https://github.com/fatihak/InkyPi/discussions/categories/show-and-tell).
+
+### General Advice
+
+We highly recommend you to include the following information in your README file:
+
+- A high quality screenshot of your working module.
+- A short, one sentence, clear description what it does.
+- What external APIs it depend on, including web links to those, and instructions on how to set up API Keys
+- Whether the API/request require a key and the user limitations of those. (Is it free?)
+- What is the current development status (WIP, searching for new maintainer or abandoned).
+
+## Plugin List
+
+The following plugin are maintained by their respective authors. 
+
+If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like!
+
+|Title |Author |Description |
+|:-|:-:|:-|
+|[InkyPi-Plugin-Template](https://github.com/fatihak/InkyPi-Plugin-Template) |[fatihak](https://github.com/fatihak) |3rd party plugin template that displays a Hello World message. |
+
+
