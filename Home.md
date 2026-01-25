@@ -12,7 +12,7 @@ https://github.com/fatihak/InkyPi/wiki/3rd-Party-Plugins
 
 ## Installing a plugin
 Follow these steps to install a custom or third-party plugin.
-- nstall the plugin using the InkyPi CLI, providing the GitHub repository URL and the plugin ID:
+- Install the plugin using the InkyPi CLI, providing the GitHub repository URL and the plugin ID:
 ```bash
 inkypi install <git_repo_url> <plugin_id>
 ```
