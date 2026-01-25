@@ -1,4 +1,4 @@
-## Module Developers
+## Plugin Developers
 
 There is always a need for more plugins. Check out the [💡 Ideas Discussion Board](https://github.com/fatihak/InkyPi/discussions/categories/ideas) to see what people are requesting.
 
@@ -24,7 +24,7 @@ We highly recommend you to include the following information in your README file
 
 The following plugin are maintained by their respective authors. 
 
-If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like!
+If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the plugin you like!
 
 |Title |Author |Description |
 |:-|:-:|:-|
