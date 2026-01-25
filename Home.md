@@ -7,6 +7,7 @@ https://github.com/fatihak/InkyPi/tree/main/src/plugins
 
 ## Third party plugins
 A community-maintained list of third-party plugins is available here:
+https://github.com/fatihak/InkyPi/wiki/3rd-Party-Plugins
 
 
 ## Installing a plugin
