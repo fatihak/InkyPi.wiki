@@ -1,4 +1,4 @@
-An open-source, modular e-ink display platform. With a growing library of installable plugins, InkyPi lets you turn a Raspberry Pi and e-ink screen into a customizable information display.
+An open-source, modular e-ink display platform. With a growing library of installable plugins, InkyPi lets you turn a Raspberry Pi and e-ink screen into a customizable dashboard for your favorite content.
 
 ## Default plugins
 
