@@ -29,5 +29,7 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |Title |Author |Description |
 |:-|:-:|:-|
 |[InkyPi-Plugin-Template](https://github.com/fatihak/InkyPi-Plugin-Template) |[fatihak](https://github.com/fatihak) |3rd party plugin template that displays a Hello World message. |
+|[InkyPi-sensor-quote](https://github.com/rs9000/inkypi-plugin-sensor-quote) |[rs9000](https://github.com/rs9000) | Display ambient sensor data along with an inspirational Zen quote of the day. |
+
 
 
