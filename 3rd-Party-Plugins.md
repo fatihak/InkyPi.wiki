@@ -32,6 +32,7 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[InkyPi-sensor-quote](https://github.com/rs9000/inkypi-plugin-sensor-quote) |[rs9000](https://github.com/rs9000) | Display ambient sensor data along with an inspirational Zen quote of the day. |
 |[seniorDashboard_allDay](https://github.com/RobinWts/InkyPi-Plugin-seniorDashboard_allDay) |[RobinWts](https://github.com/RobinWts) | Display easy to read and undestand dashboard with calendar list and simple weather for 3 days. |
 |[PluginManager](https://github.com/RobinWts/InkyPi-Plugin-PluginManager) |[RobinWts](https://github.com/RobinWts) | Install/Uninstall/Update 3rd party Plugins via the InkyPi Web-UI instead of CLI. |
+|[NodeRed](https://github.com/RobinWts/InkyPi-Plugin-NodeRed) |[RobinWts](https://github.com/RobinWts) | Integrates with Node-RED via HTTP nodes to display data on InkyPi devices. |
 
 
 
