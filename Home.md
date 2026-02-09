@@ -21,13 +21,13 @@ inkypi plugin install <plugin_id> <git_repo_url>
 ## Uninstall a plugin
 To uninstall a plugin, run:
 ```bash
-inkypi uninstall <plugin_id>
+inkypi plugin uninstall <plugin_id>
 ```
 If the plugin is referenced in any playlists, you must remove those plugin instances manually after uninstalling.
 
 ## List installed plugins
 To list all installed plugins, run:
 ```bash
-inkypi list
+inkypi plugin list
 ```
 
