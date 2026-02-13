@@ -33,6 +33,6 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[seniorDashboard_allDay](https://github.com/RobinWts/InkyPi-Plugin-seniorDashboard_allDay) |[RobinWts](https://github.com/RobinWts) | Display easy to read and undestand dashboard with calendar list and simple weather for 3 days. |
 |[PluginManager](https://github.com/RobinWts/InkyPi-Plugin-PluginManager) |[RobinWts](https://github.com/RobinWts) | Install/Uninstall/Update 3rd party Plugins via the InkyPi Web-UI instead of CLI. |
 |[NodeRed](https://github.com/RobinWts/InkyPi-Plugin-NodeRed) |[RobinWts](https://github.com/RobinWts) | Integrates with Node-RED via HTTP nodes to display data on InkyPi devices. |
-
+|[InkyPi-StockTracker](https://github.com/MEANGAIN/InkyPi-StockTracker) |[MEANGAIN](https://github.com/MEANGAIN/) |A 3rd party plugin that adds the ability to track your stocks and shares using InkyPi. | 
 
 
