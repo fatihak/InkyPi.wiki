@@ -34,5 +34,5 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[PluginManager](https://github.com/RobinWts/InkyPi-Plugin-PluginManager) |[RobinWts](https://github.com/RobinWts) | Install/Uninstall/Update 3rd party Plugins via the InkyPi Web-UI instead of CLI. |
 |[NodeRed](https://github.com/RobinWts/InkyPi-Plugin-NodeRed) |[RobinWts](https://github.com/RobinWts) | Integrates with Node-RED via HTTP nodes to display data on InkyPi devices. |
 |[InkyPi-StockTracker](https://github.com/MEANGAIN/InkyPi-StockTracker) |[MEANGAIN](https://github.com/MEANGAIN/) |A 3rd party plugin that adds the ability to track your stocks and shares using InkyPi. | 
-
+|[HardwareButtons](https://github.com/RobinWts/InkyPi-Plugin-hardwarebuttons) |[RobinWts](https://github.com/RobinWts) | Adds hardware button support. Flexible configuration of up to three actions per button for as many buttona as you find free GPIOs for. |
 
