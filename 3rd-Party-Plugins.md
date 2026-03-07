@@ -37,3 +37,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[HardwareButtons](https://github.com/RobinWts/InkyPi-Plugin-hardwarebuttons) |[RobinWts](https://github.com/RobinWts) | Adds hardware button support. Flexible configuration of up to three actions per button for as many buttons as you find free GPIOs for. |
 |[Pi-Hole](https://github.com/RobinWts/InkyPi-Plugin-PiHole)|[RobinWts](https://github.com/RobinWts)| Show Pi-Hole status and statistics and toggle blocking with optional hardware buttons |
 |[NodeRedPush](https://github.com/RobinWts/InkyPi-Plugin-NodeRedPush)|[RobinWts](https://github.com/RobinWts)| Push an entire HTML-Page to the InkyPi from NodeRed (or any other program or service) |
+|[AI Image Multiverse](https://github.com/doowylloh88/InkyPi-Image-Multiverse)|[doowylloh88](https://github.com/doowylloh88)| Updates AI Image plugin to support Open AI new models, Google Gemini & AI Horde|
