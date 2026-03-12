@@ -39,3 +39,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[NodeRedPush](https://github.com/RobinWts/InkyPi-Plugin-NodeRedPush)|[RobinWts](https://github.com/RobinWts)| Push an entire HTML-Page to the InkyPi from NodeRed (or any other program or service) |
 |[AI Image Multiverse](https://github.com/doowylloh88/InkyPi-Image-Multiverse)|[doowylloh88](https://github.com/doowylloh88)| Updates AI Image plugin to support Open AI new models, Google Gemini & AI Horde|
 |[Strava Summarizer](https://github.com/CobbleGen/InkyPi-Strava-Plugin)|[CobbleGen](https://github.com/CobbleGen)| Shows a summary and calender of your excercises on Strava over the past week.|
+|[Newspaper Posterizer](https://github.com/doowylloh88/InkyPi-Newspaper-Posterizer)|[doowylloh88](https://github.com/doowylloh88)| Fun plugin that turns your favorite newspaper headline into a easy to read "poster"|
