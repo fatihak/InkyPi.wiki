@@ -41,4 +41,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[Strava Summarizer](https://github.com/CobbleGen/InkyPi-Strava-Plugin)|[CobbleGen](https://github.com/CobbleGen)| Shows a summary and calender of your excercises on Strava over the past week.|
 |[Newspaper Posterizer](https://github.com/doowylloh88/InkyPi-Newspaper-Posterizer)|[doowylloh88](https://github.com/doowylloh88)| Fun plugin that turns your favorite newspaper headline into a easy to read "poster"|
 |[Immich Plugin](https://github.com/doowylloh88/InkyPi-Immich)|[doowylloh88](https://github.com/doowylloh88)|Dedicated Immich Plugin, added tags & presets|
-
+|[SynologyPhotos Plugin](https://github.com/chriswoj/inkypi-synology-photos)|[chriswoj](https://github.com/chriswoj)|Dedicated Synology Photos Plugin|
