@@ -43,3 +43,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[Immich Plugin](https://github.com/doowylloh88/InkyPi-Immich)|[doowylloh88](https://github.com/doowylloh88)|Dedicated Immich Plugin, added tags & presets|
 |[SynologyPhotos Plugin](https://github.com/chriswoj/inkypi-synology-photos)|[chriswoj](https://github.com/chriswoj)|Dedicated Synology Photos Plugin|
 |[InkyPi-iSolarCloud](https://github.com/jordauld1/InkyPi-iSolarCloud)|[jordauld1](https://github.com/jordauld1)| Display real-time solar, battery, and grid metrics & plot from a Sungrow inverter via the iSolarCloud Developer API.|
+|[Inky Gallery Plugin](https://github.com/doowylloh88/InkyPi-Inky-Gallery)|[doowylloh88](https://github.com/doowylloh88)|Upgrade to image album plugin - Added Tags & Presets|
