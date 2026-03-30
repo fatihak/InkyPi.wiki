@@ -29,7 +29,8 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |Title |Author |Description |
 |:-|:-:|:-|
 |[InkyPi-Plugin-Template](https://github.com/fatihak/InkyPi-Plugin-Template) |[fatihak](https://github.com/fatihak) |3rd party plugin template that displays a Hello World message. |
-|[InkyPi-sensor-quote](https://github.com/rs9000/inkypi-plugin-sensor-quote) |[rs9000](https://github.com/rs9000) | Display ambient sensor data along with an inspirational Zen quote of the day. |
+|[InkyPi-sensor-quote](https://github.com/rs9000/inkypi-plugin-sensor-quote) |[rs9000](https://github.com/rs9000) | Display ambient sensor data along with an inspirational 
+Zen quote of the day. |
 |[seniorDashboard_allDay](https://github.com/RobinWts/InkyPi-Plugin-seniorDashboard_allDay) |[RobinWts](https://github.com/RobinWts) | Display easy to read and undestand dashboard with calendar list and simple weather for 3 days. |
 |[PluginManager](https://github.com/RobinWts/InkyPi-Plugin-PluginManager) |[RobinWts](https://github.com/RobinWts) | Install/Uninstall/Update 3rd party Plugins via the InkyPi Web-UI instead of CLI. |
 |[NodeRed](https://github.com/RobinWts/InkyPi-Plugin-NodeRed) |[RobinWts](https://github.com/RobinWts) | Integrates with Node-RED via HTTP nodes to display data on InkyPi devices. |
@@ -44,4 +45,5 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[SynologyPhotos Plugin](https://github.com/chriswoj/inkypi-synology-photos)|[chriswoj](https://github.com/chriswoj)|Dedicated Synology Photos Plugin|
 |[InkyPi-iSolarCloud](https://github.com/jordauld1/InkyPi-iSolarCloud)|[jordauld1](https://github.com/jordauld1)| Display real-time solar, battery, and grid metrics & plot from a Sungrow inverter via the iSolarCloud Developer API.|
 |[Inky Gallery Plugin](https://github.com/doowylloh88/InkyPi-Inky-Gallery)|[doowylloh88](https://github.com/doowylloh88)|Upgrade to image folder plugin - Added Tags & Presets. NAS support is currently a branch|
-|[InkyPi-AdGuardHome](https://github.com/BloodAkatsuki/InkyPi-AdGuardHome) |[BloodAkatsuki](https://github.com/BloodAkatsuki) |Display AdGuard Home DNS statistics, query history and top clients. Self-hosted, no API key required. |             
+|[InkyPi-AdGuardHome](https://github.com/BloodAkatsuki/InkyPi-AdGuardHome) |[BloodAkatsuki](https://github.com/BloodAkatsuki) |Display AdGuard Home DNS statistics, query history and top clients. Self-hosted, no API key required. |
+[InkyPi-Mini-Weather](https://github.com/saulob/InkyPi-Mini-Weather) | [saulob](https://github.com/saulob) | Compact Weather plugin with current conditions and multi-day forecast, using Open-Meteo or OpenWeatherMap
