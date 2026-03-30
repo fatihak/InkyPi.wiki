@@ -46,3 +46,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 |[Inky Gallery Plugin](https://github.com/doowylloh88/InkyPi-Inky-Gallery)|[doowylloh88](https://github.com/doowylloh88)|Upgrade to image folder plugin - Added Tags & Presets. NAS support is currently a branch|
 |[InkyPi-AdGuardHome](https://github.com/BloodAkatsuki/InkyPi-AdGuardHome) |[BloodAkatsuki](https://github.com/BloodAkatsuki) |Display AdGuard Home DNS statistics, query history and top clients. Self-hosted, no API key required. |
 [InkyPi-Mini-Weather](https://github.com/saulob/InkyPi-Mini-Weather) | [saulob](https://github.com/saulob) | Compact Weather plugin with current conditions and multi-day forecast, using Open-Meteo or OpenWeatherMap
+[InkyPi-Flow-Progress](https://github.com/saulob/InkyPi-Flow-Progress) | [saulob](https://github.com/saulob) | Flow Progress is a minimal and clean widget that visualizes time progression across multiple ranges
