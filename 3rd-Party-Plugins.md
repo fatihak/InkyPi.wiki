@@ -48,3 +48,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [Mini Weather](https://github.com/saulob/InkyPi-Mini-Weather) | [saulob](https://github.com/saulob) | Compact Weather plugin with current conditions and multi-day forecast, using Open-Meteo or OpenWeatherMap
 [Flow Progress](https://github.com/saulob/InkyPi-Flow-Progress) | [saulob](https://github.com/saulob) | Minimal progress tracker with visual dots for day, week, month and year, optimized for e-paper displays in InkyPi
 [NYMTA Subway Departures](https://github.com/GrmpPnda/InkyPi-SubwayDepartures) | [GrmpPnda](https://github.com/GrmpPnda) | Live departures board for the New York City Subway. Configurable by line/station/direction. No API key required.
+[Simple Calendar](https://github.com/saulob/InkyPi-Simple-Calendar) | [saulob](https://github.com/saulob) | Minimal monthly calendar with a clean layout and highlighted current day, designed for fast readability on e-paper displays
