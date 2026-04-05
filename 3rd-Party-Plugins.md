@@ -50,3 +50,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [NYMTA Subway Departures](https://github.com/GrmpPnda/InkyPi-SubwayDepartures) | [GrmpPnda](https://github.com/GrmpPnda) | Live departures board for the New York City Subway. Configurable by line/station/direction. No API key required.
 [Simple Calendar](https://github.com/saulob/InkyPi-Simple-Calendar) | [saulob](https://github.com/saulob) | Minimal monthly calendar with highlighted current day and clean layout optimized for e-paper displays, no external integrations required
 [Today](https://github.com/saulob/InkyPi-Today) | [saulob](https://github.com/saulob) | Minimal today widget with current time, date and day progress for InkyPi
+[Now Playing](https://github.com/mattserrano/InkyPi-NowPlaying) | [mattserrano](https://github.com/mattserrano) | Display current and recently played album cover art from your Subsonic-compatible media server.
