@@ -51,3 +51,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [Simple Calendar](https://github.com/saulob/InkyPi-Simple-Calendar) | [saulob](https://github.com/saulob) | Minimal monthly calendar with highlighted current day and clean layout optimized for e-paper displays, no external integrations required
 [Today](https://github.com/saulob/InkyPi-Today) | [saulob](https://github.com/saulob) | Minimal today widget with current time, date and day progress for InkyPi
 [Now Playing](https://github.com/mattserrano/InkyPi-NowPlaying) | [mattserrano](https://github.com/mattserrano) | Display current and recently played album cover art from your Subsonic-compatible media server.
+[Trello List](https://github.com/Enakcihc/InkyPi-Trello-List) | [aaronbwong](https://github.com/aaronbwong) | Display an online list from Trello with check-list function.
