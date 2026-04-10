@@ -52,3 +52,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [Today](https://github.com/saulob/InkyPi-Today) | [saulob](https://github.com/saulob) | Minimal today widget with current time, date and day progress for InkyPi
 [Now Playing](https://github.com/mattserrano/InkyPi-NowPlaying) | [mattserrano](https://github.com/mattserrano) | Display current and recently played album cover art from your Subsonic-compatible media server.
 [Trello List](https://github.com/Enakcihc/InkyPi-Trello-List) | [aaronbwong](https://github.com/aaronbwong) | Display an online list from Trello with check-list function.
+[Steam Charts](https://github.com/saulob/InkyPi-Steam-Charts) | [saulob](https://github.com/saulob) | Displays real-time Steam game charts with trending titles, most played games, and all-time peak records, including player counts, activity trends, and optional game images
