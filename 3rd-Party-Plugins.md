@@ -54,3 +54,4 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [Trello List](https://github.com/Enakcihc/InkyPi-Trello-List) | [aaronbwong](https://github.com/aaronbwong) | Display an online list from Trello with check-list function.
 [Steam Charts](https://github.com/saulob/InkyPi-Steam-Charts) | [saulob](https://github.com/saulob) | Displays real-time Steam game charts with trending titles, most played games, and all-time peak records, including player counts and activity trends
 [PC Stats](https://github.com/sndjy1986/InkyPi-PC_Stats) | [sndjy1986](https://github.com/sndjy1986) | A high-visibility system monitor for Inky pHAT/InkyPi that pulls live telemetry from a Windows PC over your local network.
+[Emoji Mood](https://github.com/saulob/InkyPi-Emoji-Mood) | [saulob](https://github.com/saulob) | Emoji Mood is a playful and minimal widget that displays a mood emoji with an optional caption
