@@ -56,3 +56,5 @@ If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com
 [PC Stats](https://github.com/sndjy1986/InkyPi-PC_Stats) | [sndjy1986](https://github.com/sndjy1986) | A high-visibility system monitor for Inky pHAT/InkyPi that pulls live telemetry from a Windows PC over your local network.
 [Emoji Mood](https://github.com/saulob/InkyPi-Emoji-Mood) | [saulob](https://github.com/saulob) | Emoji Mood is a playful and minimal widget that displays a mood emoji with an optional caption
 [Literature Clock](https://github.com/harshithdepa/InkyPi-literature-clock) | [harshithdepa](https://github.com/harshithdepa) | Displays a literary quote referencing the current minute, with the time phrase highlighted. Bundles the JohannesNE/literature-clock dataset; works offline; no API key required.
+[BloodSugar](https://github.com/cartagena/InkyPi-BloodSugar) | [cartagena](https://github.com/cartagena) | Displays your live Dexcom blood glucose reading, trend arrow, delta from the previous reading, and time of the last reading.
+
